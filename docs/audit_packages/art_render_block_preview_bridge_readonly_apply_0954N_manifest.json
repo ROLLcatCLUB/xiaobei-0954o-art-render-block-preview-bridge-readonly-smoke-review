@@ -1,0 +1,116 @@
+{
+  "stage_id": "0954N_ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_APPLY",
+  "package_type": "github_review_audit_package",
+  "final_status": "ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_APPLY_PASS",
+  "recommended_next_stage": "0954O_ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_SMOKE",
+  "zip_path": "docs/audit_packages/art_render_block_preview_bridge_readonly_apply_0954N.zip",
+  "zip_self_entry_count": 21,
+  "self_reference_policy": "manifest entry uses SELF_REFERENTIAL_MANIFEST; validator checks zip/manifest strictly, path safety, forbidden file patterns, and text worktree newline equivalence",
+  "files": [
+    {
+      "path": "frontend/workbench/preview_bridge_candidates/art_render_blocks_readonly_preview_candidate_0954N.json",
+      "sha256": "6bcc7b79b7d3dde939e161b80e790c197b3cc1d4697a21fe035543e52fd37c95",
+      "size_bytes": 45189
+    },
+    {
+      "path": "docs/audit/art_render_block_preview_bridge_readonly_apply_0954N_report.md",
+      "sha256": "1b5c4dba3db4658fa08e198fdefd697037acfd5e63af5d763fad13454cdc12b8",
+      "size_bytes": 2627
+    },
+    {
+      "path": "docs/audit/art_render_block_preview_bridge_readonly_apply_0954N_result.json",
+      "sha256": "692f0deb221fb64f527e0aedcca2920cebdda3e894a692ed9f8104ad12eeb849",
+      "size_bytes": 1447
+    },
+    {
+      "path": "docs/audit/art_render_block_preview_bridge_readonly_apply_0954N_checklist.json",
+      "sha256": "aa98285528d89eec4fda9fa59c48096c585f7f8643e9b90cf75cebeec91258a9",
+      "size_bytes": 1468
+    },
+    {
+      "path": "scripts/validate_art_render_block_preview_bridge_readonly_apply_0954N.py",
+      "sha256": "1a1ba22e71469c5c21c5b5dcf6de97587b326ef4673507290b59bd37842d112c",
+      "size_bytes": 17846
+    },
+    {
+      "path": "docs/audit_packages/art_render_block_preview_bridge_readonly_apply_0954N_manifest.json",
+      "sha256": "SELF_REFERENTIAL_MANIFEST",
+      "size_bytes": -1
+    },
+    {
+      "path": "docs/foundation/art_render_block_preview_bridge_readonly_apply_contract_0954M.json",
+      "sha256": "d845d1eb4f719c19adea000487505a4cd0a09b3a755dd6767ef59b682cc1a93b",
+      "size_bytes": 4097
+    },
+    {
+      "path": "docs/audit/art_render_block_preview_bridge_readonly_apply_contract_0954M_result.json",
+      "sha256": "71cf724be55983efc1d25fbc7c2a9ca933ba8e64ad42aef43d994a9958d50906",
+      "size_bytes": 1649
+    },
+    {
+      "path": "docs/audit/art_render_block_preview_bridge_readonly_apply_contract_0954M_report.md",
+      "sha256": "24eafff71b995e1309253caf0c2726ba6d43f786c6457586cce54d5ee8ba2b15",
+      "size_bytes": 2102
+    },
+    {
+      "path": "docs/audit_packages/art_render_block_preview_bridge_readonly_apply_contract_0954M_manifest.json",
+      "sha256": "480ccbe12603569d9778a5bcff2e9ab04ee21069fc9f150a5a8332126e640813",
+      "size_bytes": 5809
+    },
+    {
+      "path": "docs/foundation/art_render_block_preview_bridge_apply_contract_or_gate_0954L.json",
+      "sha256": "cb352f72f9c976923cfd93833b816f61110d024ffc32109d436ec02c35dfad30",
+      "size_bytes": 3384
+    },
+    {
+      "path": "docs/audit/art_render_block_preview_bridge_apply_contract_or_gate_0954L_result.json",
+      "sha256": "fa28ff13aeb8444d1538eea32c484df5ee8cdf9a62d2dbb1ae27fb04b4812fc9",
+      "size_bytes": 1573
+    },
+    {
+      "path": "docs/foundation/art_render_block_preview_bridge_scope_contract_0954K.json",
+      "sha256": "c5aaa506b68b530ace0e0ea4e9913f33e52b219e9ed7e37aab6423d5138f992f",
+      "size_bytes": 3795
+    },
+    {
+      "path": "docs/audit/legacy_card_updates_to_art_render_block_inactive_seal_0954J_result.json",
+      "sha256": "2a6cb1b0432f5216ff62b47b7b946b0a143c22cf051e3dea3bc2411e36bca798",
+      "size_bytes": 1816
+    },
+    {
+      "path": "compatibility/card_updates/legacy_card_updates_art_render_block_inactive_apply_0954H.json",
+      "sha256": "7fc296684895fcf8b815e2bc618bddd7d77b4b50a8af423c06b324e0a0f2c12b",
+      "size_bytes": 41603
+    },
+    {
+      "path": "docs/audit/legacy_card_updates_to_art_render_block_inactive_smoke_0954I_result.json",
+      "sha256": "d4be3ebabfdb881497a0d552fe8537340d64514d69b83f9d59abf103377f8e04",
+      "size_bytes": 1631
+    },
+    {
+      "path": "subject_packs/art/render_plans/inactive_art_render_plan_0954H_qinglv_legacy_compat.json",
+      "sha256": "e14b8d50fb3f841b554a62ded1bf62f535dea9aa2a889355d93765144a76c69c",
+      "size_bytes": 1508
+    },
+    {
+      "path": "docs/contracts/workbench_runtime_preview_bridge_069E.schema.json",
+      "sha256": "809017fc2a1301dcc4c0fe4c769ce31825012c02bb89ccdf4df872c715a9b3f3",
+      "size_bytes": 3575
+    },
+    {
+      "path": "docs/frontend_experience/workbench_runtime_preview_bridge_069E_report.md",
+      "sha256": "f05419e9fa4e5162dec686f68366b73fa539fccfb07d069f7249032b53579e21",
+      "size_bytes": 1819
+    },
+    {
+      "path": "docs/frontend_experience/workbench_preview_viewmodel_contract_071A.md",
+      "sha256": "a69e86b4438aa4595914a3efdba7c7bcf4e6f62e537bf13ff3845f17b07de49e",
+      "size_bytes": 7143
+    },
+    {
+      "path": "docs/frontend_experience/workbench_preview_viewmodel_builder_071B.md",
+      "sha256": "eb6fb4c30ec20831f8de69b6e342300f1d56bafd4fa82fd6eb98781aba41cf76",
+      "size_bytes": 5256
+    }
+  ]
+}

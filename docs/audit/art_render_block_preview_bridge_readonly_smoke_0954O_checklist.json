@@ -1,0 +1,40 @@
+{
+  "stage_id": "0954O_ART_RENDER_BLOCK_PREVIEW_BRIDGE_READONLY_SMOKE",
+  "items": [
+    {
+      "id": "candidate_loaded",
+      "status": "pass",
+      "evidence": "0954N readonly preview candidate asset is readable JSON."
+    },
+    {
+      "id": "block_counts",
+      "status": "pass",
+      "evidence": "12 legacy_card_block, 1 candidate_patch_block, 1 review_gate_block, and 1 status_summary_block verified."
+    },
+    {
+      "id": "inactive_plan_reference",
+      "status": "pass",
+      "evidence": "inactive_art_render_plan_0954H_qinglv_legacy_compat is referenced and runtime_connected=false."
+    },
+    {
+      "id": "readonly_flags",
+      "status": "pass",
+      "evidence": "readonly_preview_candidate=true, teacher_review_required=true, runtime_connected=false."
+    },
+    {
+      "id": "actions_inert",
+      "status": "pass",
+      "evidence": "100 actions verified with enabled=false and executes_runtime=false."
+    },
+    {
+      "id": "boundary_static_scan",
+      "status": "pass",
+      "evidence": "No runtime/frontend/backend/provider/memory/Feishu/scoring/export/deploy action is allowed or performed."
+    },
+    {
+      "id": "package_validation",
+      "status": "pass",
+      "evidence": "Validator checks py_compile, no-arg/root execution, ZIP path safety, and manifest parity."
+    }
+  ]
+}
